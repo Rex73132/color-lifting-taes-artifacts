@@ -1,0 +1,29 @@
+run,eval,cls,metric,difficulty,ap_r40
+measured (fixed1),ablate_fixed1,car,3d,moderate,0.13
+measured (fixed1),ablate_fixed1,car,bev,moderate,5.71
+measured (fixed1),ablate_fixed1,pedestrian,3d,moderate,8.46
+measured (fixed1),ablate_fixed1,pedestrian,bev,moderate,24.64
+oracle yaw,oracle_yaw,car,3d,moderate,0.22
+oracle yaw,oracle_yaw,car,bev,moderate,7.05
+oracle yaw,oracle_yaw,pedestrian,3d,moderate,15.53
+oracle yaw,oracle_yaw,pedestrian,bev,moderate,27.79
+oracle vertical,oracle_vert,car,3d,moderate,3.08
+oracle vertical,oracle_vert,car,bev,moderate,5.71
+oracle vertical,oracle_vert,pedestrian,3d,moderate,20.14
+oracle vertical,oracle_vert,pedestrian,bev,moderate,24.64
+oracle BEV position,oracle_pos,car,3d,moderate,0.5
+oracle BEV position,oracle_pos,car,bev,moderate,12.39
+oracle BEV position,oracle_pos,pedestrian,3d,moderate,16.01
+oracle BEV position,oracle_pos,pedestrian,bev,moderate,31.57
+oracle dimensions,oracle_dims,car,3d,moderate,0.36
+oracle dimensions,oracle_dims,car,bev,moderate,6.43
+oracle dimensions,oracle_dims,pedestrian,3d,moderate,14.23
+oracle dimensions,oracle_dims,pedestrian,bev,moderate,22.24
+ground snap (real),ablate_ground1,car,3d,moderate,1.89
+ground snap (real),ablate_ground1,car,bev,moderate,5.63
+ground snap (real),ablate_ground1,pedestrian,3d,moderate,17.11
+ground snap (real),ablate_ground1,pedestrian,bev,moderate,24.59
+ground snap + registration (real),ablate_reg1,car,3d,moderate,16.44
+ground snap + registration (real),ablate_reg1,car,bev,moderate,27.36
+ground snap + registration (real),ablate_reg1,pedestrian,3d,moderate,17.11
+ground snap + registration (real),ablate_reg1,pedestrian,bev,moderate,24.59

@@ -1,0 +1,112 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU (12 GB)",
+  "model": "yolo26n-seg.pt",
+  "imgsz": 1280,
+  "conf": 0.15,
+  "stage_timing_ms": {
+    "stage1_seg": {
+      "mean": 10.44,
+      "median": 9.94,
+      "p95": 14.77
+    },
+    "stage2_encode": {
+      "mean": 2.62,
+      "median": 2.33,
+      "p95": 5.94
+    },
+    "stage3_proj_zbuf": {
+      "mean": 4.8,
+      "median": 4.66,
+      "p95": 5.99
+    },
+    "stage4a_dbscan": {
+      "mean": 34.21,
+      "median": 32.17,
+      "p95": 54.72
+    },
+    "stage4b_reg_snap_post": {
+      "mean": 16.66,
+      "median": 14.39,
+      "p95": 38.94
+    },
+    "total": {
+      "mean": 68.73,
+      "median": 60.72,
+      "p95": 116.11
+    },
+    "n_frames": 200
+  },
+  "extrinsic_probe": {
+    "n_frames": 500,
+    "regimes": {
+      "clean_0.0deg_0cm": {
+        "rot_deg": 0.0,
+        "trans_m": 0.0,
+        "elapsed_s": 51.5,
+        "metrics": {
+          "official": {
+            "car_3d": 20.32,
+            "car_bev": 29.83,
+            "ped_3d": 25.46
+          },
+          "iou05": {
+            "car_3d": 38.0,
+            "car_bev": 41.83,
+            "ped_3d": 25.46
+          }
+        }
+      },
+      "pert_0.5deg_3cm": {
+        "rot_deg": 0.5,
+        "trans_m": 0.03,
+        "elapsed_s": 45.2,
+        "metrics": {
+          "official": {
+            "car_3d": 18.01,
+            "car_bev": 28.49,
+            "ped_3d": 18.26
+          },
+          "iou05": {
+            "car_3d": 36.83,
+            "car_bev": 39.38,
+            "ped_3d": 18.26
+          }
+        }
+      },
+      "pert_1.0deg_5cm": {
+        "rot_deg": 1.0,
+        "trans_m": 0.05,
+        "elapsed_s": 45.8,
+        "metrics": {
+          "official": {
+            "car_3d": 12.35,
+            "car_bev": 20.48,
+            "ped_3d": 10.25
+          },
+          "iou05": {
+            "car_3d": 30.01,
+            "car_bev": 34.08,
+            "ped_3d": 10.25
+          }
+        }
+      },
+      "pert_2.0deg_10cm": {
+        "rot_deg": 2.0,
+        "trans_m": 0.1,
+        "elapsed_s": 46.9,
+        "metrics": {
+          "official": {
+            "car_3d": 5.03,
+            "car_bev": 8.24,
+            "ped_3d": 5.95
+          },
+          "iou05": {
+            "car_3d": 17.32,
+            "car_bev": 19.81,
+            "ped_3d": 5.95
+          }
+        }
+      }
+    }
+  }
+}

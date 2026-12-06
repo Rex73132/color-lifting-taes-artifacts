@@ -1,0 +1,36 @@
+run,r_lo,r_hi,n_gt,n_hit,recall
+baseline,0,10,1852,1445,0.7802
+baseline,10,20,3911,3196,0.8172
+baseline,20,30,3618,2332,0.6446
+baseline,30,40,2710,1317,0.486
+baseline,40,50,2013,613,0.3045
+baseline,50,60,1040,115,0.1106
+baseline,60,70,554,10,0.0181
++registration,0,10,1852,1552,0.838
++registration,10,20,3911,3565,0.9115
++registration,20,30,3618,2560,0.7076
++registration,30,40,2710,1227,0.4528
++registration,40,50,2013,375,0.1863
++registration,50,60,1040,38,0.0365
++registration,60,70,554,5,0.009
++front-end 1280,0,10,1852,1574,0.8499
++front-end 1280,10,20,3911,3581,0.9156
++front-end 1280,20,30,3618,2951,0.8156
++front-end 1280,30,40,2710,1603,0.5915
++front-end 1280,40,50,2013,502,0.2494
++front-end 1280,50,60,1040,70,0.0673
++front-end 1280,60,70,554,7,0.0126
++range-aware filt,0,10,1852,1574,0.8499
++range-aware filt,10,20,3911,3581,0.9156
++range-aware filt,20,30,3618,2983,0.8245
++range-aware filt,30,40,2710,1895,0.6993
++range-aware filt,40,50,2013,967,0.4804
++range-aware filt,50,60,1040,272,0.2615
++range-aware filt,60,70,554,39,0.0704
+coord. compression,0,10,1852,1574,0.8499
+coord. compression,10,20,3911,3581,0.9156
+coord. compression,20,30,3618,2026,0.56
+coord. compression,30,40,2710,446,0.1646
+coord. compression,40,50,2013,393,0.1952
+coord. compression,50,60,1040,210,0.2019
+coord. compression,60,70,554,148,0.2671

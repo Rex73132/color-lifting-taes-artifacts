@@ -1,0 +1,325 @@
+run,eval,cls,metric,difficulty,ap_r40
+baseline,val3768,car,2d,easy,6.69
+baseline,val3768,car,2d,moderate,6.55
+baseline,val3768,car,2d,hard,5.92
+baseline,val3768,car,3d,easy,0.1
+baseline,val3768,car,3d,moderate,0.14
+baseline,val3768,car,3d,hard,0.16
+baseline,val3768,car,bev,easy,0.97
+baseline,val3768,car,bev,moderate,1.07
+baseline,val3768,car,bev,hard,0.96
+baseline,val3768,cyclist,2d,easy,0.52
+baseline,val3768,cyclist,2d,moderate,0.37
+baseline,val3768,cyclist,2d,hard,0.39
+baseline,val3768,cyclist,3d,easy,0.0
+baseline,val3768,cyclist,3d,moderate,0.0
+baseline,val3768,cyclist,3d,hard,0.0
+baseline,val3768,cyclist,bev,easy,2.9
+baseline,val3768,cyclist,bev,moderate,1.62
+baseline,val3768,cyclist,bev,hard,1.7
+baseline,val3768,pedestrian,2d,easy,29.55
+baseline,val3768,pedestrian,2d,moderate,25.49
+baseline,val3768,pedestrian,2d,hard,21.68
+baseline,val3768,pedestrian,3d,easy,0.73
+baseline,val3768,pedestrian,3d,moderate,0.54
+baseline,val3768,pedestrian,3d,hard,0.57
+baseline,val3768,pedestrian,bev,easy,3.98
+baseline,val3768,pedestrian,bev,moderate,3.28
+baseline,val3768,pedestrian,bev,hard,2.85
++dim completion,val3768_wp4r1,car,2d,easy,2.68
++dim completion,val3768_wp4r1,car,2d,moderate,3.74
++dim completion,val3768_wp4r1,car,2d,hard,4.4
++dim completion,val3768_wp4r1,car,3d,easy,0.06
++dim completion,val3768_wp4r1,car,3d,moderate,0.1
++dim completion,val3768_wp4r1,car,3d,hard,0.15
++dim completion,val3768_wp4r1,car,bev,easy,3.26
++dim completion,val3768_wp4r1,car,bev,moderate,4.62
++dim completion,val3768_wp4r1,car,bev,hard,5.05
++dim completion,val3768_wp4r1,cyclist,2d,easy,2.78
++dim completion,val3768_wp4r1,cyclist,2d,moderate,1.83
++dim completion,val3768_wp4r1,cyclist,2d,hard,1.96
++dim completion,val3768_wp4r1,cyclist,3d,easy,1.1
++dim completion,val3768_wp4r1,cyclist,3d,moderate,0.45
++dim completion,val3768_wp4r1,cyclist,3d,hard,0.45
++dim completion,val3768_wp4r1,cyclist,bev,easy,1.89
++dim completion,val3768_wp4r1,cyclist,bev,moderate,0.89
++dim completion,val3768_wp4r1,cyclist,bev,hard,0.88
++dim completion,val3768_wp4r1,pedestrian,2d,easy,27.66
++dim completion,val3768_wp4r1,pedestrian,2d,moderate,23.0
++dim completion,val3768_wp4r1,pedestrian,2d,hard,19.24
++dim completion,val3768_wp4r1,pedestrian,3d,easy,4.35
++dim completion,val3768_wp4r1,pedestrian,3d,moderate,3.36
++dim completion,val3768_wp4r1,pedestrian,3d,hard,2.74
++dim completion,val3768_wp4r1,pedestrian,bev,easy,12.59
++dim completion,val3768_wp4r1,pedestrian,bev,moderate,10.26
++dim completion,val3768_wp4r1,pedestrian,bev,hard,8.31
++gated shift,ablate_gatedshift,car,2d,easy,2.68
++gated shift,ablate_gatedshift,car,2d,moderate,3.74
++gated shift,ablate_gatedshift,car,2d,hard,4.4
++gated shift,ablate_gatedshift,car,3d,easy,0.06
++gated shift,ablate_gatedshift,car,3d,moderate,0.1
++gated shift,ablate_gatedshift,car,3d,hard,0.15
++gated shift,ablate_gatedshift,car,bev,easy,3.26
++gated shift,ablate_gatedshift,car,bev,moderate,4.62
++gated shift,ablate_gatedshift,car,bev,hard,5.05
++gated shift,ablate_gatedshift,cyclist,2d,easy,2.86
++gated shift,ablate_gatedshift,cyclist,2d,moderate,1.78
++gated shift,ablate_gatedshift,cyclist,2d,hard,1.9
++gated shift,ablate_gatedshift,cyclist,3d,easy,0.89
++gated shift,ablate_gatedshift,cyclist,3d,moderate,0.43
++gated shift,ablate_gatedshift,cyclist,3d,hard,0.43
++gated shift,ablate_gatedshift,cyclist,bev,easy,1.6
++gated shift,ablate_gatedshift,cyclist,bev,moderate,0.84
++gated shift,ablate_gatedshift,cyclist,bev,hard,0.84
++gated shift,ablate_gatedshift,pedestrian,2d,easy,29.37
++gated shift,ablate_gatedshift,pedestrian,2d,moderate,24.56
++gated shift,ablate_gatedshift,pedestrian,2d,hard,20.87
++gated shift,ablate_gatedshift,pedestrian,3d,easy,7.94
++gated shift,ablate_gatedshift,pedestrian,3d,moderate,6.22
++gated shift,ablate_gatedshift,pedestrian,3d,hard,5.41
++gated shift,ablate_gatedshift,pedestrian,bev,easy,20.71
++gated shift,ablate_gatedshift,pedestrian,bev,moderate,17.56
++gated shift,ablate_gatedshift,pedestrian,bev,hard,15.3
++z-buffer,ablate_zbuf1,car,2d,easy,2.85
++z-buffer,ablate_zbuf1,car,2d,moderate,3.95
++z-buffer,ablate_zbuf1,car,2d,hard,4.64
++z-buffer,ablate_zbuf1,car,3d,easy,0.06
++z-buffer,ablate_zbuf1,car,3d,moderate,0.11
++z-buffer,ablate_zbuf1,car,3d,hard,0.17
++z-buffer,ablate_zbuf1,car,bev,easy,3.44
++z-buffer,ablate_zbuf1,car,bev,moderate,4.87
++z-buffer,ablate_zbuf1,car,bev,hard,5.35
++z-buffer,ablate_zbuf1,cyclist,2d,easy,3.47
++z-buffer,ablate_zbuf1,cyclist,2d,moderate,2.21
++z-buffer,ablate_zbuf1,cyclist,2d,hard,2.27
++z-buffer,ablate_zbuf1,cyclist,3d,easy,1.52
++z-buffer,ablate_zbuf1,cyclist,3d,moderate,0.54
++z-buffer,ablate_zbuf1,cyclist,3d,hard,0.54
++z-buffer,ablate_zbuf1,cyclist,bev,easy,2.26
++z-buffer,ablate_zbuf1,cyclist,bev,moderate,1.05
++z-buffer,ablate_zbuf1,cyclist,bev,hard,1.03
++z-buffer,ablate_zbuf1,pedestrian,2d,easy,33.32
++z-buffer,ablate_zbuf1,pedestrian,2d,moderate,26.84
++z-buffer,ablate_zbuf1,pedestrian,2d,hard,23.5
++z-buffer,ablate_zbuf1,pedestrian,3d,easy,8.98
++z-buffer,ablate_zbuf1,pedestrian,3d,moderate,6.96
++z-buffer,ablate_zbuf1,pedestrian,3d,hard,6.05
++z-buffer,ablate_zbuf1,pedestrian,bev,easy,23.45
++z-buffer,ablate_zbuf1,pedestrian,bev,moderate,20.3
++z-buffer,ablate_zbuf1,pedestrian,bev,hard,16.69
++tracker/2D fix,ablate_fixed1,car,2d,easy,60.84
++tracker/2D fix,ablate_fixed1,car,2d,moderate,45.79
++tracker/2D fix,ablate_fixed1,car,2d,hard,37.01
++tracker/2D fix,ablate_fixed1,car,3d,easy,0.06
++tracker/2D fix,ablate_fixed1,car,3d,moderate,0.13
++tracker/2D fix,ablate_fixed1,car,3d,hard,0.19
++tracker/2D fix,ablate_fixed1,car,bev,easy,3.62
++tracker/2D fix,ablate_fixed1,car,bev,moderate,5.71
++tracker/2D fix,ablate_fixed1,car,bev,hard,6.36
++tracker/2D fix,ablate_fixed1,cyclist,2d,easy,0.2
++tracker/2D fix,ablate_fixed1,cyclist,2d,moderate,0.12
++tracker/2D fix,ablate_fixed1,cyclist,2d,hard,0.12
++tracker/2D fix,ablate_fixed1,cyclist,3d,easy,1.91
++tracker/2D fix,ablate_fixed1,cyclist,3d,moderate,1.24
++tracker/2D fix,ablate_fixed1,cyclist,3d,hard,0.79
++tracker/2D fix,ablate_fixed1,cyclist,bev,easy,2.59
++tracker/2D fix,ablate_fixed1,cyclist,bev,moderate,1.49
++tracker/2D fix,ablate_fixed1,cyclist,bev,hard,1.41
++tracker/2D fix,ablate_fixed1,pedestrian,2d,easy,46.67
++tracker/2D fix,ablate_fixed1,pedestrian,2d,moderate,40.11
++tracker/2D fix,ablate_fixed1,pedestrian,2d,hard,34.67
++tracker/2D fix,ablate_fixed1,pedestrian,3d,easy,10.49
++tracker/2D fix,ablate_fixed1,pedestrian,3d,moderate,8.46
++tracker/2D fix,ablate_fixed1,pedestrian,3d,hard,6.92
++tracker/2D fix,ablate_fixed1,pedestrian,bev,easy,28.59
++tracker/2D fix,ablate_fixed1,pedestrian,bev,moderate,24.64
++tracker/2D fix,ablate_fixed1,pedestrian,bev,hard,20.72
++ground snap,ablate_ground1,car,2d,easy,60.69
++ground snap,ablate_ground1,car,2d,moderate,45.7
++ground snap,ablate_ground1,car,2d,hard,36.91
++ground snap,ablate_ground1,car,3d,easy,1.06
++ground snap,ablate_ground1,car,3d,moderate,1.89
++ground snap,ablate_ground1,car,3d,hard,2.28
++ground snap,ablate_ground1,car,bev,easy,3.4
++ground snap,ablate_ground1,car,bev,moderate,5.63
++ground snap,ablate_ground1,car,bev,hard,6.33
++ground snap,ablate_ground1,cyclist,2d,easy,0.2
++ground snap,ablate_ground1,cyclist,2d,moderate,0.12
++ground snap,ablate_ground1,cyclist,2d,hard,0.12
++ground snap,ablate_ground1,cyclist,3d,easy,2.26
++ground snap,ablate_ground1,cyclist,3d,moderate,1.3
++ground snap,ablate_ground1,cyclist,3d,hard,1.11
++ground snap,ablate_ground1,cyclist,bev,easy,2.66
++ground snap,ablate_ground1,cyclist,bev,moderate,1.61
++ground snap,ablate_ground1,cyclist,bev,hard,1.54
++ground snap,ablate_ground1,pedestrian,2d,easy,46.69
++ground snap,ablate_ground1,pedestrian,2d,moderate,40.13
++ground snap,ablate_ground1,pedestrian,2d,hard,34.68
++ground snap,ablate_ground1,pedestrian,3d,easy,19.33
++ground snap,ablate_ground1,pedestrian,3d,moderate,17.11
++ground snap,ablate_ground1,pedestrian,3d,hard,14.9
++ground snap,ablate_ground1,pedestrian,bev,easy,28.56
++ground snap,ablate_ground1,pedestrian,bev,moderate,24.59
++ground snap,ablate_ground1,pedestrian,bev,hard,20.69
++registration,ablate_reg1,car,2d,easy,62.13
++registration,ablate_reg1,car,2d,moderate,47.26
++registration,ablate_reg1,car,2d,hard,37.1
++registration,ablate_reg1,car,3d,easy,16.99
++registration,ablate_reg1,car,3d,moderate,16.44
++registration,ablate_reg1,car,3d,hard,14.97
++registration,ablate_reg1,car,bev,easy,29.55
++registration,ablate_reg1,car,bev,moderate,27.36
++registration,ablate_reg1,car,bev,hard,25.1
++registration,ablate_reg1,cyclist,2d,easy,0.2
++registration,ablate_reg1,cyclist,2d,moderate,0.12
++registration,ablate_reg1,cyclist,2d,hard,0.12
++registration,ablate_reg1,cyclist,3d,easy,2.26
++registration,ablate_reg1,cyclist,3d,moderate,1.3
++registration,ablate_reg1,cyclist,3d,hard,1.11
++registration,ablate_reg1,cyclist,bev,easy,2.66
++registration,ablate_reg1,cyclist,bev,moderate,1.61
++registration,ablate_reg1,cyclist,bev,hard,1.54
++registration,ablate_reg1,pedestrian,2d,easy,46.69
++registration,ablate_reg1,pedestrian,2d,moderate,40.13
++registration,ablate_reg1,pedestrian,2d,hard,34.68
++registration,ablate_reg1,pedestrian,3d,easy,19.33
++registration,ablate_reg1,pedestrian,3d,moderate,17.11
++registration,ablate_reg1,pedestrian,3d,hard,14.9
++registration,ablate_reg1,pedestrian,bev,easy,28.56
++registration,ablate_reg1,pedestrian,bev,moderate,24.59
++registration,ablate_reg1,pedestrian,bev,hard,20.69
++front-end 1280,ablate_frontend1,car,2d,easy,64.92
++front-end 1280,ablate_frontend1,car,2d,moderate,53.27
++front-end 1280,ablate_frontend1,car,2d,hard,41.43
++front-end 1280,ablate_frontend1,car,3d,easy,17.18
++front-end 1280,ablate_frontend1,car,3d,moderate,17.51
++front-end 1280,ablate_frontend1,car,3d,hard,16.4
++front-end 1280,ablate_frontend1,car,bev,easy,28.89
++front-end 1280,ablate_frontend1,car,bev,moderate,28.68
++front-end 1280,ablate_frontend1,car,bev,hard,26.94
++front-end 1280,ablate_frontend1,cyclist,2d,easy,0.05
++front-end 1280,ablate_frontend1,cyclist,2d,moderate,0.05
++front-end 1280,ablate_frontend1,cyclist,2d,hard,0.05
++front-end 1280,ablate_frontend1,cyclist,3d,easy,1.97
++front-end 1280,ablate_frontend1,cyclist,3d,moderate,1.39
++front-end 1280,ablate_frontend1,cyclist,3d,hard,1.26
++front-end 1280,ablate_frontend1,cyclist,bev,easy,2.37
++front-end 1280,ablate_frontend1,cyclist,bev,moderate,1.76
++front-end 1280,ablate_frontend1,cyclist,bev,hard,1.6
++front-end 1280,ablate_frontend1,pedestrian,2d,easy,56.65
++front-end 1280,ablate_frontend1,pedestrian,2d,moderate,53.51
++front-end 1280,ablate_frontend1,pedestrian,2d,hard,45.31
++front-end 1280,ablate_frontend1,pedestrian,3d,easy,22.58
++front-end 1280,ablate_frontend1,pedestrian,3d,moderate,21.45
++front-end 1280,ablate_frontend1,pedestrian,3d,hard,18.68
++front-end 1280,ablate_frontend1,pedestrian,bev,easy,29.91
++front-end 1280,ablate_frontend1,pedestrian,bev,moderate,29.84
++front-end 1280,ablate_frontend1,pedestrian,bev,hard,26.31
++range-aware filt,ablate_filt1,car,2d,easy,64.88
++range-aware filt,ablate_filt1,car,2d,moderate,55.78
++range-aware filt,ablate_filt1,car,2d,hard,44.05
++range-aware filt,ablate_filt1,car,3d,easy,17.17
++range-aware filt,ablate_filt1,car,3d,moderate,17.49
++range-aware filt,ablate_filt1,car,3d,hard,17.09
++range-aware filt,ablate_filt1,car,bev,easy,29.42
++range-aware filt,ablate_filt1,car,bev,moderate,30.38
++range-aware filt,ablate_filt1,car,bev,hard,27.9
++range-aware filt,ablate_filt1,cyclist,2d,easy,0.05
++range-aware filt,ablate_filt1,cyclist,2d,moderate,0.05
++range-aware filt,ablate_filt1,cyclist,2d,hard,0.05
++range-aware filt,ablate_filt1,cyclist,3d,easy,1.96
++range-aware filt,ablate_filt1,cyclist,3d,moderate,1.39
++range-aware filt,ablate_filt1,cyclist,3d,hard,1.26
++range-aware filt,ablate_filt1,cyclist,bev,easy,2.37
++range-aware filt,ablate_filt1,cyclist,bev,moderate,1.76
++range-aware filt,ablate_filt1,cyclist,bev,hard,1.6
++range-aware filt,ablate_filt1,pedestrian,2d,easy,56.65
++range-aware filt,ablate_filt1,pedestrian,2d,moderate,53.48
++range-aware filt,ablate_filt1,pedestrian,2d,hard,45.28
++range-aware filt,ablate_filt1,pedestrian,3d,easy,22.58
++range-aware filt,ablate_filt1,pedestrian,3d,moderate,21.42
++range-aware filt,ablate_filt1,pedestrian,3d,hard,18.64
++range-aware filt,ablate_filt1,pedestrian,bev,easy,29.91
++range-aware filt,ablate_filt1,pedestrian,bev,moderate,29.8
++range-aware filt,ablate_filt1,pedestrian,bev,hard,26.25
++rider composition,ablate_rider1,car,2d,easy,64.88
++rider composition,ablate_rider1,car,2d,moderate,55.78
++rider composition,ablate_rider1,car,2d,hard,44.05
++rider composition,ablate_rider1,car,3d,easy,17.17
++rider composition,ablate_rider1,car,3d,moderate,17.49
++rider composition,ablate_rider1,car,3d,hard,17.09
++rider composition,ablate_rider1,car,bev,easy,29.42
++rider composition,ablate_rider1,car,bev,moderate,30.38
++rider composition,ablate_rider1,car,bev,hard,27.9
++rider composition,ablate_rider1,cyclist,2d,easy,32.76
++rider composition,ablate_rider1,cyclist,2d,moderate,19.62
++rider composition,ablate_rider1,cyclist,2d,hard,17.77
++rider composition,ablate_rider1,cyclist,3d,easy,19.81
++rider composition,ablate_rider1,cyclist,3d,moderate,11.13
++rider composition,ablate_rider1,cyclist,3d,hard,10.01
++rider composition,ablate_rider1,cyclist,bev,easy,20.49
++rider composition,ablate_rider1,cyclist,bev,moderate,11.56
++rider composition,ablate_rider1,cyclist,bev,hard,11.73
++rider composition,ablate_rider1,pedestrian,2d,easy,64.76
++rider composition,ablate_rider1,pedestrian,2d,moderate,59.47
++rider composition,ablate_rider1,pedestrian,2d,hard,50.21
++rider composition,ablate_rider1,pedestrian,3d,easy,25.64
++rider composition,ablate_rider1,pedestrian,3d,moderate,23.24
++rider composition,ablate_rider1,pedestrian,3d,hard,20.69
++rider composition,ablate_rider1,pedestrian,bev,easy,34.0
++rider composition,ablate_rider1,pedestrian,bev,moderate,32.39
++rider composition,ablate_rider1,pedestrian,bev,hard,29.12
+no centre shift,ablate_nocenter,car,2d,easy,2.4
+no centre shift,ablate_nocenter,car,2d,moderate,3.53
+no centre shift,ablate_nocenter,car,2d,hard,3.85
+no centre shift,ablate_nocenter,car,3d,easy,0.03
+no centre shift,ablate_nocenter,car,3d,moderate,0.07
+no centre shift,ablate_nocenter,car,3d,hard,0.08
+no centre shift,ablate_nocenter,car,bev,easy,1.89
+no centre shift,ablate_nocenter,car,bev,moderate,2.71
+no centre shift,ablate_nocenter,car,bev,hard,2.33
+no centre shift,ablate_nocenter,cyclist,2d,easy,2.86
+no centre shift,ablate_nocenter,cyclist,2d,moderate,1.78
+no centre shift,ablate_nocenter,cyclist,2d,hard,1.9
+no centre shift,ablate_nocenter,cyclist,3d,easy,0.89
+no centre shift,ablate_nocenter,cyclist,3d,moderate,0.43
+no centre shift,ablate_nocenter,cyclist,3d,hard,0.43
+no centre shift,ablate_nocenter,cyclist,bev,easy,1.6
+no centre shift,ablate_nocenter,cyclist,bev,moderate,0.84
+no centre shift,ablate_nocenter,cyclist,bev,hard,0.84
+no centre shift,ablate_nocenter,pedestrian,2d,easy,29.37
+no centre shift,ablate_nocenter,pedestrian,2d,moderate,24.56
+no centre shift,ablate_nocenter,pedestrian,2d,hard,20.87
+no centre shift,ablate_nocenter,pedestrian,3d,easy,7.94
+no centre shift,ablate_nocenter,pedestrian,3d,moderate,6.22
+no centre shift,ablate_nocenter,pedestrian,3d,hard,5.41
+no centre shift,ablate_nocenter,pedestrian,bev,easy,20.71
+no centre shift,ablate_nocenter,pedestrian,bev,moderate,17.56
+no centre shift,ablate_nocenter,pedestrian,bev,hard,15.3
+coord. compression,ablate_adapt1,car,2d,easy,54.57
+coord. compression,ablate_adapt1,car,2d,moderate,38.94
+coord. compression,ablate_adapt1,car,2d,hard,31.77
+coord. compression,ablate_adapt1,car,3d,easy,15.6
+coord. compression,ablate_adapt1,car,3d,moderate,13.58
+coord. compression,ablate_adapt1,car,3d,hard,12.87
+coord. compression,ablate_adapt1,car,bev,easy,25.73
+coord. compression,ablate_adapt1,car,bev,moderate,20.88
+coord. compression,ablate_adapt1,car,bev,hard,19.73
+coord. compression,ablate_adapt1,cyclist,2d,easy,0.04
+coord. compression,ablate_adapt1,cyclist,2d,moderate,0.05
+coord. compression,ablate_adapt1,cyclist,2d,hard,0.05
+coord. compression,ablate_adapt1,cyclist,3d,easy,1.89
+coord. compression,ablate_adapt1,cyclist,3d,moderate,1.16
+coord. compression,ablate_adapt1,cyclist,3d,hard,1.23
+coord. compression,ablate_adapt1,cyclist,bev,easy,2.33
+coord. compression,ablate_adapt1,cyclist,bev,moderate,1.52
+coord. compression,ablate_adapt1,cyclist,bev,hard,1.54
+coord. compression,ablate_adapt1,pedestrian,2d,easy,55.13
+coord. compression,ablate_adapt1,pedestrian,2d,moderate,50.7
+coord. compression,ablate_adapt1,pedestrian,2d,hard,42.53
+coord. compression,ablate_adapt1,pedestrian,3d,easy,20.86
+coord. compression,ablate_adapt1,pedestrian,3d,moderate,19.59
+coord. compression,ablate_adapt1,pedestrian,3d,hard,16.9
+coord. compression,ablate_adapt1,pedestrian,bev,easy,27.75
+coord. compression,ablate_adapt1,pedestrian,bev,moderate,26.71
+coord. compression,ablate_adapt1,pedestrian,bev,hard,24.11
